@@ -1,5 +1,9 @@
-import pytest
+import unittest
 import addThings
 
-def test_AddThings():
-  assert addThings.addThings(2, 2) == 4
+class TestAddThings(unittest.TestCase):
+  def test_addThings(self):
+    result = addThings(2, 2)
+    self.assertEqual(result, 4)
+if __name__ == '__main__':
+    unittest.main()
