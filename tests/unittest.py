@@ -1,2 +1,5 @@
+import pytest
+import addThings
+
 def unittest():
-  assert addThings(2, 2) == 4
+  assert addThings.addThings(2, 2) == 4
